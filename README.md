@@ -42,3 +42,7 @@ calls relevant.
   between videos and stops after repeated blocks; rerun later to resume.
 
 The script also runs on its own: `python scripts/yt_ingest.py --help`.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
